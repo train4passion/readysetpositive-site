@@ -320,7 +320,7 @@
         padding: 10px 6px;
         min-height: 36px;
       }
-      .fallback a:hover, .fallback a:focus-visible { text-decoration: underline; }
+      .fallback a:hover, .fallback a:focus-visible { text-decoration: underline; } .sms-consent { margin-top: 20px; text-align: left; border: 1px solid var(--card-line); border-radius: 16px; background: rgba(255, 255, 255, 0.03); padding: 18px 20px; } .sms-consent label { display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: 0.98rem; line-height: 1.65; color: var(--text); font-weight: 500; } .sms-consent input[type="checkbox"] { flex: 0 0 auto; width: 20px; height: 20px; margin-top: 2px; accent-color: var(--teal); } .sms-consent a { color: var(--teal); font-weight: 700; text-decoration: none; } .sms-consent a:hover, .sms-consent a:focus-visible { text-decoration: underline; } .sms-consent p { margin: 10px 0 0 32px; font-size: 0.9rem; line-height: 1.6; color: var(--muted); }
 
       /* Contact */
       .contact-lines {
@@ -483,7 +483,7 @@
         <ol class="steps">
           <li>
             <span class="num" aria-hidden="true">1</span>
-            <span>Book your free call.<span class="sub">It takes 30 minutes.</span></span>
+            <span>Book your free call.<span class="sub">It takes 15 minutes.</span></span>
           </li>
           <li>
             <span class="num" aria-hidden="true">2</span>
@@ -510,7 +510,7 @@
           Calendar not loading?
           <a href="https://api.leadconnectorhq.com/widget/bookings/leak-sample-call" target="_blank" rel="noopener">Open the booking page&nbsp;&#8599;</a>
         </p>
-<p class="fallback">By booking, you agree to receive confirmation and reminder texts from Ready Set Positive about your appointment. Message frequency varies. Msg & data rates may apply. Reply STOP to opt out, HELP for help.</p>
+<div class="sms-consent"><label for="sms-consent"><input type="checkbox" id="sms-consent" name="sms-consent" /> <span><strong>Text messages only:</strong> Yes, I agree to receive text messages from Ready Set Positive about my Leak Sample, my booking, and service updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. See our <a href="/privacy-policy">Privacy Policy</a> and <a href="/sms-terms">SMS Terms</a>.</span></label><p>Checking this box is for text messages only. It does not sign you up for email, and it is not required to book.</p></div>
       </section>
 
       <section class="block" aria-labelledby="contact-heading">
@@ -622,8 +622,8 @@
         <p class="signoff"><span class="brand">Ready Set Positive.</span> We find the leaks, you get the leads.</p>
         <p class="legal-line">Ready Set Positive is a brand of PASSIONATE HEALTH LLC. 2453 St Joseph St, West Bloomfield, MI 48324</p>
         <nav class="footer-links" aria-label="Legal">
-          <a href="#privacy">Privacy Policy</a>
-          <a href="#terms">Terms of Service</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a> <a href="/sms-terms">SMS Terms</a>
         </nav>
       </footer>
 
